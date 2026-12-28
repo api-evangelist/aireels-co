@@ -1,0 +1,28 @@
+aid: aireels-co
+name: AI Reels
+description: 'AI Reels is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/aireels-co/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-28'
+modified: '2026-12-28'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://aireels.co/
+- type: Documentation
+  url: https://aireels.co/docs/mcp
+x-submission-notes: 'OWNER SUBMISSION. List one API: MCP server https://aireels.co/mcp (Streamable HTTP,
+  OAuth 2.1 PKCE, dynamic registration). Different company from aireels-pro.'
+x-submission-probe: 'probed 2026-12-28: site 200, invented path 404; docs 200, MCP 401 (auth)'
